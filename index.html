@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-euDxkLaQ6T+9J4Mr4nMx0VSVBOViKNowXfRK5XcegRs=' 'sha256-igvj1MBEJ9QmuitX2qpmMyu+OaBOjUrcghvP55BdOZs='; style-src 'self' 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'self'; frame-src blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Interview Study Website</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="unlock.js"></script>
+</head>
+<body>
+<main id="gate">
+  <section class="panel" aria-labelledby="heading">
+    <div class="mark" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4.5" y="10" width="15" height="11" rx="2"/><path d="M8 10V6a4 4 0 0 1 8 0v4M12 14v3" stroke-linecap="round"/></svg>
+    </div>
+    <h1 id="heading">Interview Study Website</h1>
+    <p>Enter your passphrase to open the interview website.</p>
+    <form id="unlock-form">
+      <label for="secret">Passphrase</label>
+      <div class="field"><input id="secret" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required><button id="show" type="button" aria-label="Show passphrase">Show</button></div>
+      <button id="unlock" class="primary" type="submit">Unlock website</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <footer><span class="dot"></span> Decrypted locally · Automatically locks after 15 min of inactivity</footer>
+  </section>
+</main>
+<section id="reader" hidden>
+  <header><span>Interview Study Website</span><button id="lock" type="button">Lock website</button></header>
+  <div id="frame-holder"></div>
+</section>
+</body>
+</html>

@@ -1,0 +1,23 @@
+:root{color-scheme:dark; font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:#e8edf5;background:#0d1521}
+*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+#gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 15% 0%,#233b50 0%,transparent 60%),#0d1521}
+.panel{width:min(100%,430px);padding:32px;background:#141f2d;border:1px solid #324256;border-radius:20px;box-shadow:0 24px 70px #0005}
+.mark{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#244454;color:#9be6d7;margin-bottom:24px}
+.eyebrow{font-size:11px;letter-spacing:.15em;font-weight:700;color:#9be6d7}
+h1{margin:7px 0 8px;font-size:clamp(25px,5vw,32px);line-height:1.2;letter-spacing:-.05em}
+p{color:#aebdd0;margin:0 0 24px}label{display:block;font-weight:600;margin-bottom:8px}
+.field{display:flex;border:1px solid #516079;border-radius:10px;background:#101925;overflow:hidden}
+.field:focus-within{outline:2px solid #82d5cc;outline-offset:2px}
+input{background:transparent;color:#f1f5f9;border:0;outline:0;padding:13px;min-width:0;flex:1}
+#show{border:0;background:transparent;color:#9be6d7;padding:8px 13px}
+.primary{margin-top:16px;width:100%;background:#9be6d7;color:#122a2d;border:0;border-radius:10px;padding:13px;font-weight:700}
+.primary:hover{background:#bef4e9}.primary:disabled{opacity:.55;cursor:wait}
+#status{font-size:14px;margin:12px 0 0;min-height:1.4em;color:#ffd3bf}
+footer{border-top:1px solid #324256;margin-top:20px;padding-top:16px;font-size:12px;color:#aebdd0}
+.dot{display:inline-block;width:7px;height:7px;background:#9be6d7;border-radius:50%;margin-right:4px}
+#reader{height:100vh;height:100dvh;display:flex;flex-direction:column}
+#reader header{display:flex;align-items:center;justify-content:space-between;padding:8px max(12px,env(safe-area-inset-right));gap:10px;flex-shrink:0;font-size:14px;font-weight:600;background:#142333}
+#lock{padding:7px 14px;border:1px solid #597083;color:#dce9ef;background:#203346;border-radius:8px}
+#frame-holder{flex:1;min-height:0}iframe{height:100%;width:100%;border:0;background:white;display:block}
+@media(max-width:480px){.panel{padding:24px}#gate{padding:16px}}
